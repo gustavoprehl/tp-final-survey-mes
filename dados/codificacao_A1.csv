@@ -18,3 +18,16 @@ Aderência ao planejado mensal - nem todos os responsáveis fazem plano de budge
 17/11/2026 23:32:56,sim,Dados dos ativos (torres). Ainda em processo de sanitizacao da base de ativos,QUALIDADE,SISTEMA,QUALIDADE,SISTEMA,QUALIDADE,SISTEMA
 19/11/2026 16:02:42,sim,A usabilidade nos milhares de dashboards,USUARIO,NAO_INFORMADA,USUARIO,NAO_INFORMADA,USUARIO,NAO_INFORMADA
 23/11/2026 13:38:09,sim,Eficácia dos testes,OPERACAO,NAO_INFORMADA,OPERACAO,NAO_INFORMADA,OPERACAO,NAO_INFORMADA
+28/11/2026 13:18:56,sim,"Latência das cargas, falta monitoramento no pipeline.",,,,,OPERACAO,FERRAMENTA
+28/11/2026 14:23:06,sim,"Quanto tempo as automações economizam, ninguém mediu o antes.",,,,,NEGOCIO,SISTEMA
+28/11/2026 17:43:10,sim,"Quanto tempo as automações economizam, ninguém mediu o antes.",,,,,NEGOCIO,SISTEMA
+29/11/2026 02:12:55,sim,Adoção dos relatórios pelos gestores. Não tenho acesso aos logs.,,,,,USUARIO,FERRAMENTA
+29/11/2026 06:51:10,sim,Uso real dos dashboards; não temos log de acesso no Power BI.,,,,,USUARIO,FERRAMENTA
+29/11/2026 09:21:53,sim,"Quanto tempo as automações economizam, ninguém mediu o antes.",,,,,NEGOCIO,SISTEMA
+29/11/2026 12:39:52,sim,"Taxa de erro nos dados de origem, depende de outra área.",,,,,QUALIDADE,ADESAO
+29/11/2026 12:46:32,sim,"Taxa de erro nos dados de origem, depende de outra área.",,,,,QUALIDADE,ADESAO
+29/11/2026 13:03:45,sim,"Latência das cargas, falta monitoramento no pipeline.",,,,,OPERACAO,FERRAMENTA
+30/11/2026 00:35:39,sim,retrabalho por demanda,,,,,ENTREGA,NAO_INFORMADA
+30/11/2026 11:41:21,sim,"Latência das cargas, falta monitoramento no pipeline.",,,,,OPERACAO,FERRAMENTA
+30/11/2026 14:04:21,sim,"Taxa de erro nos dados de origem, depende de outra área.",,,,,QUALIDADE,ADESAO
+30/11/2026 14:28:19,sim,Adoção dos relatórios pelos gestores. Não tenho acesso aos logs.,,,,,USUARIO,FERRAMENTA
